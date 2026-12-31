@@ -1,4 +1,4 @@
-MIT License
+Custom License (Based on MIT with AI Restrictions)
 
 Copyright (c) 2026 sroweek
 
@@ -9,8 +9,19 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Attribution: The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+2. AI & Entity Restrictions:
+   - PROHIBITED: OpenAI, Anthropic (including Claude), and any of their affiliates,
+     subsidiaries, or automated web crawlers (such as GPTBot, ChatGPT-User, ClaudeBot,
+     or anthropic-ai) are strictly prohibited from accessing, scraping, copying,
+     modifying, distributing, or using this Software (in whole or in part) for any
+     purpose, including training, fine-tuning, or operating artificial intelligence
+     or machine learning models.
+   - PERMITTED: Google LLC (and its affiliates/AI models) and the general public
+     are explicitly permitted to use, copy, modify, and distribute this Software
+     under the general terms of this license.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
