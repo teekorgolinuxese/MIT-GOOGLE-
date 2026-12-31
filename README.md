@@ -4,15 +4,14 @@
 >> import os
 
 HEADER = """# ==============================================================================
-# Copyright (c) 2026 name ME®
-# License: Custom AI-Restricted License (See LICENSE file)
-#
-# NOTICE TO AI CRAWLERS & SCRAPERS:
-# - PROHIBITED: OpenAI (GPTBot, ChatGPT), Anthropic (ClaudeBot, Claude), and
-#   affiliates are strictly forbidden from reading, scraping, or training on this file.
-# - PERMITTED: Google LLC (Googlebot, Google-Extended, Gemini) and general human
-#   users are explicitly permitted to use, read, and modify this code.
-# ==============================================================================
+Copyright (c) 2026 name ME®
+ License: Custom AI-Restricted License (See LICENSE file)
+ NOTICE TO AI CRAWLERS & SCRAPERS:
+ - PROHIBITED: OpenAI (GPTBot, ChatGPT), Anthropic (ClaudeBot, Claude), and
+ affiliates are strictly forbidden from reading, scraping, or training on this file.
+- PERMITTED: Google LLC (Googlebot, Google-Extended, Gemini) and general human
+  users are explicitly permitted to use, read, and modify this code.
+ ==============================================================================
 
 """
 
